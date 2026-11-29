@@ -4,6 +4,16 @@ Public-data forecasting of Great Britain's national electricity demand for the f
 
 Developed by **Ahsan bin Ahmed**. The project combines energy-system analysis, chronological model validation, feature engineering and comparative forecast evaluation.
 
+## Latest prospective results — 29 November 2026
+
+For **23–29 November**, Demand Lab recorded **455.78 MW MAE**, compared with NESO's **414.36 MW** on **28 matched half-hours** (**10.00% higher error**). Bias was **+179.86 MW**, compared with **+388.14 MW** for NESO. It had lower nightly MAE on four of seven nights, but its larger misses outweighed those gains.
+
+Across all **eight scored nights, 22–29 November**, Demand Lab MAE was **443.16 MW**, compared with NESO's **379.78 MW** (**16.69% higher**). Bias was **+113.03 MW**, compared with **+356.84 MW**. The historical backtest advantage has not been reproduced in this short prospective sample; lower average bias has not meant lower MAE.
+
+The operational model remains frozen as `november-2026-frozen-v1`; these results have not been used to retune it. Historical backtests and prospective scores are reported separately, including losses.
+
+[Full weekly and cumulative results](reports/prospective-2026-11-29.md) · [Daily public summaries](data/prospective_daily_summary.csv) · [MAE and bias CSV](data/prospective_mae_bias.csv)
+
 ## Historical results through 18 November 2026
 
 The blended demand model recorded **461.6 MW MAE**, compared with **509.0 MW** for NESO's original forecast on **1,248 matched half-hours**. This is a **9.3% reduction in average absolute forecast error**.
@@ -52,7 +62,7 @@ The aggregate advantage was concentrated on 12 and 14 November. Across the other
 
 Training began with earlier public data from 2023 onward. Component settings and blend weights were selected using chronological 2025 validation predictions. The historical 2026 simulation refitted components monthly using earlier observations.
 
-The 2026 period has been inspected repeatedly during development. Results are historical development evidence. Prospective performance recording is the next evaluation stage.
+The 2026 period has been inspected repeatedly during development. Results are historical development evidence. Prospective performance recording began with the target night of 22 November 2026; the latest scores are reported above.
 
 ## Scope and timing
 
