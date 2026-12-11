@@ -4,31 +4,31 @@ Public-data forecasting of Great Britain's national electricity demand for the f
 
 Developed by **Ahsan bin Ahmed**. The project combines energy-system analysis, chronological model validation, feature engineering and comparative forecast evaluation.
 
-## Latest prospective results — 5 December 2026
+## Latest prospective results — 11 December 2026
 
-### Current week: 30 November–5 December (partial)
+### Current week: 7–11 December (partial)
 
-Six nights, 24 matched half-hours. Sunday is not yet scored.
-
-| Forecast | Half-hours | MAE (MW) | Bias (MW) | MAE reduction vs NESO |
-|---|---:|---:|---:|---:|
-| NESO original | 24 | 548.71 | -98.12 | +0.00% |
-| Demand Correction | 24 | 574.80 | -223.17 | -4.76% |
-| Demand Lab | 24 | 536.74 | +140.01 | +2.18% |
-
-### Cumulative prospective results: 22 November–5 December
-
-14 nights, 56 matched half-hours, no missing dates.
+Five nights, 20 matched half-hours. Saturday and Sunday are not yet scored.
 
 | Forecast | Half-hours | MAE (MW) | Bias (MW) | MAE reduction vs NESO |
 |---|---:|---:|---:|---:|
-| NESO original | 56 | 452.18 | +161.86 | +0.00% |
-| Demand Correction | 56 | 413.28 | +36.82 | +8.60% |
-| Demand Lab | 56 | 483.27 | +124.59 | -6.88% |
+| NESO original | 20 | 292.85 | -3.15 | +0.00% |
+| Demand Correction | 20 | 313.29 | -128.19 | -6.98% |
+| Demand Lab | 20 | 384.05 | -127.47 | -31.14% |
+
+### Cumulative prospective results: 22 November–11 December
+
+20 nights, 80 matched half-hours, no missing dates.
+
+| Forecast | Half-hours | MAE (MW) | Bias (MW) | MAE reduction vs NESO |
+|---|---:|---:|---:|---:|
+| NESO original | 80 | 405.77 | +102.05 | +0.00% |
+| Demand Correction | 80 | 386.85 | -22.99 | +4.66% |
+| Demand Lab | 80 | 437.52 | +57.08 | -7.82% |
 
 Demand Correction has the lowest MAE over the cumulative sample. Demand Lab has lower absolute bias than NESO but higher MAE; lower bias does not guarantee smaller misses. The operational model remains `november-2026-frozen-v1`, with no retuning in this update. Historical development backtests and prospective scores remain separate.
 
-[Full report and evidence limitations](reports/prospective-2026-12-05.md) · [Daily summaries](data/prospective_daily_summary.csv) · [MAE and bias CSV](data/prospective_mae_bias.csv)
+[Full report and evidence limitations](reports/prospective-2026-12-11.md) · [Daily summaries](data/prospective_daily_summary.csv) · [MAE and bias CSV](data/prospective_mae_bias.csv)
 
 ## Historical results through 18 November 2026
 
